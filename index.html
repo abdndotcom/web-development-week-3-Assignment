@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic SEO Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to build a semantic HTML5 page with accessibility and SEO best practices.">
+    <meta name="keywords" content="HTML5, Semantic HTML, Accessibility, SEO, Beginner Web Development">
+    <meta name="author" content="Your Name">
+    <title>Building a Semantic HTML5 Page</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section with Site Identity -->
+    <header class="site-header">
+        <h1>Building a Semantic HTML5 Page</h1>
+        <p>Accessible and SEO-friendly web design for beginners</p>
+        
+        <!-- Navigation with Accessibility Support -->
+        <nav aria-label="Main Navigation" class="main-nav">
+            <ul>
+                <li><a href="#about" title="Learn about this page">About</a></li>
+                <li><a href="#tutorial" title="Read the tutorial section">Tutorial</a></li>
+                <li><a href="#contact" title="Contact the author">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="content-container">
+        <!-- About Section -->
+        <section id="about" aria-labelledby="about-heading" class="card">
+            <h2 id="about-heading">About This Page</h2>
+            <p>This page demonstrates how to structure a basic web page using HTML5 semantic tags. It is designed to be both accessible to screen readers and optimized for search engines.</p>
+            <button class="btn">Read More</button>
+        </section>
+
+        <!-- Tutorial Section -->
+        <section id="tutorial" aria-labelledby="tutorial-heading" class="card">
+            <h2 id="tutorial-heading">HTML5 Semantic Tutorial</h2>
+
+            <!-- Article for Tutorial Content -->
+            <article class="card-inner">
+                <h3>Why Use Semantic HTML?</h3>
+                <p>Semantic HTML improves the meaning and structure of your content. Screen readers can easily interpret it, and search engines can better understand your page.</p>
+            </article>
+
+            <article class="card-inner">
+                <h3>Key Semantic Elements</h3>
+                <ul>
+                    <li><strong>&lt;header&gt;</strong> – Represents the introductory content or navigation.</li>
+                    <li><strong>&lt;nav&gt;</strong> – Defines a section for navigation links.</li>
+                    <li><strong>&lt;main&gt;</strong> – Holds the main content unique to the page.</li>
+                    <li><strong>&lt;section&gt;</strong> – Groups related content.</li>
+                    <li><strong>&lt;article&gt;</strong> – Represents independent, self-contained content.</li>
+                    <li><strong>&lt;footer&gt;</strong> – Contains footer information like copyright.</li>
+                </ul>
+            </article>
+            <button class="btn">Start Tutorial</button>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" aria-labelledby="contact-heading" class="card">
+            <h2 id="contact-heading">Contact</h2>
+            <p>If you have any questions about semantic HTML, feel free to <a href="mailto:example@email.com">email me</a>.</p>
+            <button class="btn">Contact Me</button>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <p>&copy; 2025 Oyediran Abideen. All rights reserved.</p>
+        <p><small>Built with ❤️ using HTML5 semantic tags.</small></p>
+    </footer>
+</body>
+</html>

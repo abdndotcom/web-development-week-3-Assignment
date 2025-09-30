@@ -1,0 +1,110 @@
+/* ===========================
+   Global Styles
+   =========================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===========================
+   Header
+   =========================== */
+.site-header {
+    background-color: #004080;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #003060;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.main-nav a:hover {
+    background-color: #0066cc;
+}
+
+/* ===========================
+   Content
+   =========================== */
+.content-container {
+    margin: 30px auto;
+    max-width: 900px;
+    padding: 0 15px;
+}
+
+/* Card Styling - Demonstrates Box Model */
+.card {
+    background-color: #ffffff;
+    border: 2px solid #cccccc;
+    border-radius: 10px;
+    margin: 20px 0;         /* Margin = space outside */
+    padding: 20px;          /* Padding = space inside */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #004080;
+}
+
+.card-inner {
+    border: 1px dashed #999;
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #f0f8ff;
+}
+
+/* ===========================
+   Footer
+   =========================== */
+.site-footer {
+    background-color: #004080;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-top: 4px solid #003060;
+}
+
+/* ===========================
+   Buttons
+   =========================== */
+.btn {
+    display: inline-block;
+    background-color: #004080;
+    color: white;
+    padding: 10px 20px;
+    border: 2px solid #003060;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #0066cc;
+    transform: scale(1.05);
+}
